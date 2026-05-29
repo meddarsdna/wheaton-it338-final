@@ -1,0 +1,17 @@
+.page {
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  color: #ccd6f6;
+  line-height: 1.8;
+}
+
+.page h1 {
+  font-size: 2.5rem;
+  color: #e0e0ff;
+  margin-bottom: 1.5rem;
+}
+
+.page p {
+  font-size: 1.05rem;
+}
